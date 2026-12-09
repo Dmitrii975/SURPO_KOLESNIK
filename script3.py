@@ -1,1 +1,1 @@
-print("Switched to branch one and added script and modified")
+print(10/2)
